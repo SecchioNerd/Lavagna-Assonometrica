@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>ISO</title>
+</head>
+<body>
+
+  <div class="toolbar">
+    <label>Colore: <input type="color" id="colorPicker" value="#ffffff"></label>
+    <label>Spessore: <input type="range" id="brushSize" min="1" max="50" value="4"></label>
+    <button id="clearBtn" onclick="ricarica()">Pulisci</button>
+    <button id="saveBtn">Salva .PNG</button>
+
+    <label class="comand">
+      <input id="Linea" type="radio" name="scelta" value="opzione1" class="checkbox"><img src="img/linea.png" alt="Linea" class="imgComand">
+    </label>
+    <label class="comand">  
+      <input id="Scarabocchio" type="radio" name="scelta" value="opzione1" class="checkbox"><img src="img/scarabocchio.png" alt="Scarabocchio" class="imgComand">
+    </label>
+    <label class="comand">
+      <input id="Raggi" type="radio" name="scelta" value="opzione1" class="checkbox"><img src="img/raggi.png" alt="Raggi" class="imgComand">
+    </label>
+    <label class="comand">
+      <input id="Gomma" type="radio" name="scelta" value="opzione1" class="checkbox"><img src="img/gomma.png" alt="Gomma" class="imgComand">
+    </label>
+  </div>
+
+  <canvas id="areaDisegno"></canvas>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
